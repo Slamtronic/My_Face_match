@@ -1,0 +1,6 @@
+{
+  "name": "Face Match",
+  "description": "Capture two faces using your camera and use Gemini AI to compare and check if they match with detailed visual explanation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
